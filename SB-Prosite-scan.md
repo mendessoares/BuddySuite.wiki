@@ -1,7 +1,7 @@
 ## --prosite_scan, -psc
 
 ### Description
-
+Annotate sequence features with Prosite Scan. Internet connection required.
 ### Argument
 #### Argument1(type)
 
