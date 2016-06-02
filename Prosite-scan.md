@@ -1,0 +1,23 @@
+## --prosite_scan, -psc
+
+### Description
+
+### Argument
+#### Argument1(type)
+
+**optional**
+
+### Example
+#### Input file
+
+``` 
+Example
+```
+
+#### Usage example 1
+`$ sb unit_test_resources/Mnemiopsis_pep.fa -prr 2 | -psc`
+
+#### Output
+```
+Example output
+```
