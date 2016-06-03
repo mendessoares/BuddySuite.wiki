@@ -59,7 +59,7 @@ ORIGIN
 //
 ```
 
-#### Usage example 1 - dna sequence
+#### Usage example 
 `$ sb Mle-Panxα2.gb -psc`
 
 #### Output
@@ -160,7 +160,7 @@ ggggggucaggccgggugauucuucaucaucuggcagauaaccuccaucccuguacuuuu
 gagaaacuuauuaggagguacugguggcugaagaggaacgaguauguccaguauaaugga
 caucuaaagacuucuuag
 ```
-#### Usage example 2 - rna sequence
+#### Usage example 
 `$ sb Mle-Panxα4.fa -psc`
 
 #### Output
@@ -242,7 +242,7 @@ fmnigaggreivqiltdnsnpllfskifddltnllittsknadvienlskldssvielgs
 kdsi*
 ```
 
-#### Usage example 3 - protein
+#### Usage example
 `$ sb Mle-Panxα4.fa -psc`
 
 #### Output
