@@ -1,7 +1,8 @@
 ## --prosite_scan, -psc
 
 ### Description
-Annotate a DNA, RNA or protein sequence using [ExPASy PROSITE website](http://prosite.expasy.org/) with Prosite Scan. Internet connection required.
+Annotate a DNA, RNA or protein sequence using [ExPASy PROSITE website](http://prosite.expasy.org/) with Prosite Scan. Internet connection required. Returns a list of features associated with the locus or loci submitted to ExPasy Prosite as well as their location.
+
 ### Argument
 #### Filename(string)
 
