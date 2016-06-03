@@ -5,6 +5,7 @@ Annotate a DNA, RNA or protein sequence using [ExPASy PROSITE website](http://pr
 
 ### Argument
 #### Filename(string)
+File with DNA, RNA or protein sequences to be annotated.
 
 #### quiet(bool)
 **optional** Defaults to False. Outputs results to active window. Change to True suppresses all outputs. 
