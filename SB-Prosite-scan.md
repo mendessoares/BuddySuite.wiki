@@ -3,9 +3,10 @@
 ### Description
 Annotate a DNA, RNA or protein sequence using [ExPASy PROSITE website](http://prosite.expasy.org/) with Prosite Scan. Internet connection required.
 ### Argument
-#### Argument1(type)
+#### Filename(string)
 
-**optional**
+#### quiet(bool)
+**optional** Defaults to False. Outputs results to active window. Change to True suppresses all outputs. 
 
 ### Example 1 - DNA sequence
 #### Input file 
